@@ -5,7 +5,6 @@
 ### Benchmark the models behind your OpenAI-compatible router — then route each task to the one that's actually good at it.
 
 [![CI](https://github.com/vaishnavi14k/RouteBench/actions/workflows/ci.yml/badge.svg)](https://github.com/vaishnavi14k/RouteBench/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f97316.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%E2%89%A522-339933.svg)](package.json)
 [![Tests](https://img.shields.io/badge/tests-200%20passing-brightgreen.svg)](#tests)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-blueviolet.svg)](CONTRIBUTING.md)
