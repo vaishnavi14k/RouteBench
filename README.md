@@ -27,6 +27,7 @@ A local-first CLI **and** dashboard that profiles LLMs on **real, executed work*
 - [Why](#why)
 - [Quickstart (no endpoint needed)](#quickstart-no-endpoint-needed)
 - [Run against a real endpoint](#run-against-a-real-endpoint)
+- [My Benchmark Results](#my-benchmark-results)
 - [What makes it different](#what-makes-it-different)
 - [The dashboard](#the-dashboard)
 - [Benchmark packs](#benchmark-packs)
@@ -36,7 +37,7 @@ A local-first CLI **and** dashboard that profiles LLMs on **real, executed work*
 - [Tests](#tests)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
-- [License](#license)
+
 
 ---
 
@@ -291,6 +292,4 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** for project layout, how to add a benc
 
 ---
 
-## License
 
-[MIT](LICENSE) © vaishnavi14k
