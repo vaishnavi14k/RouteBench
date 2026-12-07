@@ -4,7 +4,7 @@
 
 ### Benchmark the models behind your OpenAI-compatible router — then route each task to the one that's actually good at it.
 
-[![CI](https://github.com/GodrezJr2/RouteBench/actions/workflows/ci.yml/badge.svg)](https://github.com/GodrezJr2/RouteBench/actions/workflows/ci.yml)
+[![CI](https://github.com/vaishnavi14k/RouteBench/actions/workflows/ci.yml/badge.svg)](https://github.com/vaishnavi14k/RouteBench/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f97316.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%E2%89%A522-339933.svg)](package.json)
 [![Tests](https://img.shields.io/badge/tests-200%20passing-brightgreen.svg)](#tests)
@@ -53,7 +53,7 @@ RouteBench answers that and emits a routing config you can drop into your gatewa
 ## Quickstart (no endpoint needed)
 
 ```bash
-git clone https://github.com/GodrezJr2/RouteBench
+git clone https://github.com/vaishnavi14k/RouteBench
 cd RouteBench
 npm run demo
 ```
@@ -98,6 +98,30 @@ npm run bench -- --output results/results.json --report results/report.md --rout
 `results/routing.json` is a clean router export — **no API key included** — with per-task `category_rules`.
 
 ---
+
+## My Benchmark Results
+
+I tested RouteBench locally using Ollama with two lightweight LLMs.
+
+### Model Benchmark
+
+| Model | Overall Score | Avg Latency | Error Rate |
+|---|---:|---:|---:|
+| llama3.2:3b | 67 | 53.7s | 0% |
+| qwen2.5:3b | 64 | 24.6s | 0% |
+
+### Agentic Benchmark
+
+Both models completed 1 out of 4 repository-repair tasks successfully.
+
+| Model | Tasks Solved | Avg Latency |
+|---|---:|---:|
+| qwen2.5:3b | 1/4 | 635.3s |
+| llama3.2:3b | 1/4 | 731.0s |
+
+Both models successfully repaired the cart task but struggled with the scheduling, LRU cache, and expression tasks.
+
+**Observation:** llama3.2:3b achieved a slightly higher overall score, while qwen2.5:3b had lower average latency in the single-turn benchmark. These results demonstrate why model selection should consider task performance and latency rather than relying on one metric.
 
 ## What makes it different
 
@@ -269,4 +293,4 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** for project layout, how to add a benc
 
 ## License
 
-[MIT](LICENSE) © GodrezJr2
+[MIT](LICENSE) © vaishnavi14k
